@@ -1,5 +1,10 @@
 # 💫 About Me:
-# Hi there 👋, I'm Shakila Begum<br><br>## 💻 Frontend Developer | Passionate Web Designer<br><br>Welcome to my GitHub profile!  <br>I'm **Shakila Begum**, a creative and dedicated **Frontend Developer** who loves building modern, responsive, and user-friendly websites.<br><br>---<br><br>## 🚀 About Me<br><br>- 🔭 I’m currently working on Frontend Projects  <br>- 🌱 I’m learning Advanced JavaScript & React  <br>- 💡 Love creating clean UI/UX designs  <br>- 🎯 Goal: Become a Full Stack Developer  <br>- ⚡ Fun fact: I enjoy coding and exploring new technologies  <br><br>---<br><br>## 🛠️ Skills & Tools<br><br>### 🌐 Frontend Development<br>- HTML5  <br>- CSS3  <br>- Bootstrap  <br>- Tailwind CSS  <br>- JavaScript  <br><br>### ⚙️ Tools<br>- Git & GitHub  <br>- VS Code  <br>- Figma  <br><br>---<br><br>## 📈 GitHub Stats<br><br>```text<br>⭐ Public Repositories<br>🔥 Contribution Activity<br>🚀 Continuous Learning
+# Hi there 👋, I'm Shakila Begum<br><br> 
+## 💻 Frontend Developer | Passionate Web Designer<br><br>Welcome to my GitHub profile!  <br>I'm **Shakila Begum**, a creative and dedicated **Frontend Developer** who loves building modern, responsive, and user-friendly websites.<br><br>
+## 🚀 About Me<br><br>- 🔭 I’m currently working on Frontend Projects  <br>- 🌱 I’m learning Advanced JavaScript & React  <br>- 💡 Love creating clean UI/UX designs  <br>- 🎯 Goal: Become a Full Stack Developer  <br>- ⚡ Fun fact: I enjoy coding and exploring new technologies  <br><br>
+## 🛠️ Skills & Tools<br><br>
+### 🌐 Frontend Development<br>- HTML5  <br>- CSS3  <br>- Bootstrap  <br>- Tailwind CSS  <br>- JavaScript  <br><br>
+### ⚙️ Tools<br>- Git & GitHub  <br>- VS Code  <br>- Figma  <br><br>
 
 
 ## 🌐 Socials:
